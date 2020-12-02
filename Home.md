@@ -2,7 +2,7 @@ Welcome to the ohmyzsh wiki!
 
 * Checkout branch `feature/personal-setup`
 
-* Add the following `s
+* Create the file `~/.zshrc` with the following:
 
 ```sh
 . ~/.bash_profile
