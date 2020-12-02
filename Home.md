@@ -6,4 +6,4 @@ Welcome to the ohmyzsh wiki!
 * Checkout branch `feature/personal-setup`
 
 * Create the file `~/.zshrc`
-* Create the file ~/.bash_profile`
+* Create the file `~/.bash_profile`
