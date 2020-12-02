@@ -1,10 +1,14 @@
 Welcome to the ohmyzsh wiki!
 
+* Checkout branch `feature/personal-setup`
+
+* Add the following `s
+
 ```sh
 . ~/.bash_profile
 
 # Path to your oh-my-zsh installation.
-export ZSH=/Users/marcellodesales/.oh-my-zsh
+export ZSH=/Users/${USER}/.oh-my-zsh
 
 . ~/.oh-my-zsh/lib/cli-versions.sh
 
@@ -97,10 +101,10 @@ if [ -f ~/.bashrc ]; then
 fi
 
 # The next line updates PATH for the Google Cloud SDK.
-if [ -f '/Users/marcellodesales/Downloads/google-cloud-sdk/path.zsh.inc' ]; then . '/Users/marcellodesales/Downloads/google-cloud-sdk/path.zsh.inc'; fi
+if [ -f '/Users/${USER}/Downloads/google-cloud-sdk/path.zsh.inc' ]; then . '/Users/${USER}/Downloads/google-cloud-sdk/path.zsh.inc'; fi
 
 # The next line enables shell command completion for gcloud.
-if [ -f '/Users/marcellodesales/Downloads/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/marcellodesales/Downloads/google-cloud-sdk/completion.zsh.inc'; fi
+if [ -f '/Users/${USER}/Downloads/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/${USER}/Downloads/google-cloud-sdk/completion.zsh.inc'; fi
 
 export PATH="/usr/local/opt/openssl@1.1/bin:$PATH"
 
