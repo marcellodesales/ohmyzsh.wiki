@@ -3,7 +3,7 @@ Welcome to the ohmyzsh wiki!
 * Clone this repo
 
 * Install the font https://github.com/powerline/fonts/blob/master/RobotoMono/Roboto%20Mono%20for%20Powerline.ttf
-  * Setup `Iterm2 -> Preferences -> Profiles -> Default -> Fonts` 
+  * Setup `Iterm2 -> Preferences -> Profiles -> Default -> Text -> Fonts` 
   * `ITerm 3.3.7`
 
 * Checkout branch `feature/personal-setup`
