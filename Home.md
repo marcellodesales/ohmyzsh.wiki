@@ -26,3 +26,6 @@ Welcome to the ohmyzsh wiki!
 ```console
 chsh -s $(which zsh)
 ```
+
+> Don't forget to install `gitmoji`
+> `brew install gitmoji`
