@@ -50,9 +50,20 @@ While there is no direct relationship between GitHub codes and emojis, GitHub su
 | 🐬 | Dolphin (DolphinDB) | `:dolphin:` |
 | 🐙 | Octopus (Octave) | `:octopus:` |
 | 🪐 | Saturn (Saturn.jl) | `:saturn:` |
+| ☸️ | Kubernetes          | `:wheel_of_dharma` |
+| 🎡 | Helm Charts       | `:ferris_wheel:` |
+| 🍱 | Namespaces        | `:bento:` |
+| ☁️  | Cloud Provider  | `:cloud:` |
+
+## Utilities
+
+| Emoji | Description | GitHub Code |
+|-------|------------|-------------|
 | 📦 | Package (Package Manager) | `:package:` |
 | ⚙️ | Gear (Configuration) | `:gear:` |
 | 🗜️ | Clamp (Compression) | `:compression:` |
+| 🏗 | Deployment / Infra | `:building_construction:` |
+
 
 ## gitmoji
 
