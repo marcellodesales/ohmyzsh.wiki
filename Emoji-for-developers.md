@@ -101,6 +101,8 @@ See also [gitmoji](https://gitmoji.carloscuesta.me/).
 
 ## Language or platform-specific emojis
 
+* These are my personal list of emojis for the things I didn't find before
+
 | Emoji | Description | GitHub Code |
 |-------|------------|-------------|
 | ☕ | Hot Beverage (Java) | `:coffee:` |
@@ -120,6 +122,7 @@ See also [gitmoji](https://gitmoji.carloscuesta.me/).
 | 🎡 | Helm Charts       | `:ferris_wheel:` |
 | 🍱 | Namespaces        | `:bento:` |
 | ☁️  | Cloud Provider  | `:cloud:` |
+| 🍪 | Web Cookies     | `:cookie:` | 
 
 ## Utilities
 
