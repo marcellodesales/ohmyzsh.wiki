@@ -1,3 +1,7 @@
+# Emoji for Developer Automation
+
+I'm passionate about automation and emojis have been used in Git for a while... here are some examples I've been using on my repos based on different emoji automation projects.
+
 ## Gitmoji-cz
 
 | Emoji | Description | GitHub Code |
@@ -113,26 +117,28 @@ See also [gitmoji](https://gitmoji.carloscuesta.me/).
 | 💎 | Gem Stone (Ruby) | `:gem:` |
 | 🥐 | Croissant (Vue.js) | `:croissant:` |
 | 🍦 | Ice Cream (React) | `:icecream:` |
-| 🐳 | Whale (Docker) | `:whale:` |
 | 🐋 | Whale (Apache Whale) | `:whale2:` |
-| 🐬 | Dolphin (DolphinDB) | `:dolphin:` |
 | 🐙 | Octopus (Octave) | `:octopus:` |
 | 🪐 | Saturn (Saturn.jl) | `:saturn:` |
-| ☸️ | Kubernetes          | `:wheel_of_dharma:` |
-| 🎡 | Helm Charts       | `:ferris_wheel:` |
-| 🍱 | Namespaces        | `:bento:` |
-| ☁️  | Cloud Provider  | `:cloud:` |
-| 🍪 | Web Cookies     | `:cookie:` | 
 
 ## Utilities
 
 | Emoji | Description | GitHub Code |
 |-------|------------|-------------|
+| 🍪 | Web Cookies     | `:cookie:` | 
 | 📦 | Package (Package Manager) | `:package:` |
 | ⚙️ | Gear (Configuration) | `:gear:` |
 | 🗜️ | Clamp (Compression) | `:compression:` |
 | 🏗 | Deployment / Infra | `:building_construction:` |
-
+| 🐳 | Whale (Docker) | `:whale:` |
+| ☸️ | Kubernetes          | `:wheel_of_dharma:` |
+| 🎡 | Helm Charts       | `:ferris_wheel:` |
+| 🍱 | Namespaces        | `:bento:` |
+| ☁️  | Cloud Provider  | `:cloud:` |
+| 🐬 | Dolphin (DolphinDB) | `:dolphin:` |
+| 🐘 | Postgres            | `:elephant:` |
+| 🥬 | Mongodb             | :leafy_green:` |
+| 🌱 | Migration script    | :seedling:` |
 
 ## gitmoji
 
@@ -178,12 +184,7 @@ Sure, here's a table with Gitmoji emojis and their corresponding GitHub codes:
 | 💬 | Work with text | `:speech_balloon:` |
 | 🙈 | Add or update a .gitignore file | `:see_no_evil:` |
 
-Sure, here are the tables for each of the four different examples using the same table format as provided before:
-
 # Emoji for Developers
-
-Sure, there's the same list of software engineering-related emojis using a Markdown annotated table:
-While there is no direct relationship between GitHub codes and emojis, GitHub supports emoji syntax in many of its features such as issues, pull requests, and comments. Here's a table that combines the previous lists with GitHub's emoji syntax:
 
 | Emoji | Description | GitHub Code |
 |-------|------------|-------------|
@@ -214,25 +215,3 @@ While there is no direct relationship between GitHub codes and emojis, GitHub su
 | 📉 | Chart Decreasing | `:chart_with_downwards_trend:` |
 | 📜 | Scroll | `:scroll:` |
 | 📃 | Page With Curl | `:page_with_curl:` |
-
-
-## Codepoints
-
-| Emoji | Description | GitHub code |
-|-------|-------------|---------------|
-| :go: | Go | `:go:` |
-| :java: | Java | `:java:` |
-| :javascript: | JavaScript | `:javascript:` |
-| :php: | PHP | `:php:` |
-| :python: | Python | `:python:` |
-| :ruby: | Ruby | `:ruby:` |
-| :typescript: | TypeScript | `:typescript:` |
-| :react: | React | `:react:` |
-| :vue: | Vue.js | `:vue:` |
-| :angular: | Angular | `:angular:` |
-| :nodejs: | Node.js | `:nodejs:` |
-| :docker: | Docker | `:docker:` |
-| :kubernetes: | Kubernetes | `:kubernetes:` |
-| :jenkins: | Jenkins | `:jenkins:` |
-| :git: | Git | `:git:` |
-| :github: | GitHub | `:github:` |
