@@ -137,8 +137,8 @@ See also [gitmoji](https://gitmoji.carloscuesta.me/).
 | ☁️  | Cloud Provider  | `:cloud:` |
 | 🐬 | Dolphin (DolphinDB) | `:dolphin:` |
 | 🐘 | Postgres            | `:elephant:` |
-| 🥬 | Mongodb             | :leafy_green:` |
-| 🌱 | Migration script    | :seedling:` |
+| 🥬 | Mongodb             | `:leafy_green:` |
+| 🌱 | Migration script    | `:seedling:` |
 
 ## gitmoji
 
