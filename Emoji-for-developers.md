@@ -133,6 +133,7 @@ See also [gitmoji](https://gitmoji.carloscuesta.me/).
 | 🐳 | Whale (Docker) | `:whale:` |
 | ☸️ | Kubernetes          | `:wheel_of_dharma:` |
 | 🎡 | Helm Charts       | `:ferris_wheel:` |
+| 🧮 | Lambda Function   | `:abacus:` |
 | 🍱 | Namespaces        | `:bento:` |
 | ☁️  | Cloud Provider  | `:cloud:` |
 | 🐬 | Dolphin (DolphinDB) | `:dolphin:` |
