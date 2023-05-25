@@ -1,6 +1,6 @@
 # Emoji for Developer Automation
 
-I'm passionate about automation and emojis have been used in Git for a while... here are some examples I've been using on my repos based on different emoji automation projects.
+I'm passionate about automation and emojis have been used in Git for a while... here are some examples I've been using on my repos based on different emoji automation projects. Mostly from https://www.emojiall.com/en/all-emojis?type=normal
 
 ## Language or platform-specific emojis
 
