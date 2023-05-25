@@ -2,6 +2,55 @@
 
 I'm passionate about automation and emojis have been used in Git for a while... here are some examples I've been using on my repos based on different emoji automation projects.
 
+## Language or platform-specific emojis
+
+* These are my personal list of emojis for the things I didn't find before
+
+| Emoji | Description | GitHub Code |
+|-------|------------|-------------|
+| ☕ | Hot Beverage (Java) | `:coffee:` |
+| 🦀 | Crab (Rust) | `:crab:` |
+| 🐍 | Snake (Python) | `:snake:` |
+| 🐘 | Elephant (Apache Hadoop) | `:elephant:` |
+| 🍎 | Red Apple (Swift) | `:apple:` |
+| 💎 | Gem Stone (Ruby) | `:gem:` |
+| 🥐 | Croissant (Vue.js) | `:croissant:` |
+| 🍦 | Ice Cream (React) | `:icecream:` |
+| 🐋 | Whale (Apache Whale) | `:whale2:` |
+| 🐙 | Octopus (Octave) | `:octopus:` |
+| 🪐 | Saturn (Saturn.jl) | `:saturn:` |
+
+## Utilities I'm maintaining
+
+| Emoji | Description | GitHub Code |
+|-------|------------|-------------|
+| 🍪 | Web Cookies     | `:cookie:` | 
+| 📦 | Package (Package Manager) | `:package:` |
+| ⚙️ | Gear (Configuration) | `:gear:` |
+| 🗜️ | Clamp (Compression) | `:compression:` |
+| 🏗 | Deployment / Infra | `:building_construction:` |
+| 🐳 | Whale (Docker) | `:whale:` |
+| ☸️ | Kubernetes          | `:wheel_of_dharma:` |
+| 🎡 | Helm Charts       | `:ferris_wheel:` |
+| 🧮 | Lambda Function   | `:abacus:` |
+| 🍱 | Namespaces        | `:bento:` |
+| ☁️  | Cloud Provider  | `:cloud:` |
+| 🐬 | Dolphin (DolphinDB) | `:dolphin:` |
+| 🐘 | Postgres            | `:elephant:` |
+| 🥬 | Mongodb             | `:leafy_green:` |
+| 🌱 | Migration script    | `:seedling:` |
+| 🛢 | Database            | `:oil_drum:` |
+| 🚮 | Garbage Collection  | `:put_litter_in_its_place:` |
+| ✉️  | Email / Envelop     | `:email:` |
+| 🔗 | Link                | `:link:` |
+| 🩹 | Bug Patch | `:adhesive_bandage:` |
+| 🤖 | AI   | `:robot:` |
+| 💬 | Chat   | `:speech_ballon:` |
+| ⛓️ | Blockchain | `:chain:` |
+| 🧠 | ChatGPT | `:brain:` |
+| 🏃 | Run Process | `:runner:` | 
+| 🐸 | Artifactory | `:frog:` |
+
 ## Gitmoji-cz
 
 | Emoji | Description | GitHub Code |
@@ -100,46 +149,7 @@ See also [gitmoji](https://gitmoji.carloscuesta.me/).
 |  👌  | Code review changes | `:ok_hand:` |
 |  ♿️  | Accessibility | `:wheelchair:` |
 |  🚚  | Move/rename repository | `:truck:` |
-|  🎭  | Other | [Be creative](http://www
-
-
-## Language or platform-specific emojis
-
-* These are my personal list of emojis for the things I didn't find before
-
-| Emoji | Description | GitHub Code |
-|-------|------------|-------------|
-| ☕ | Hot Beverage (Java) | `:coffee:` |
-| 🦀 | Crab (Rust) | `:crab:` |
-| 🐍 | Snake (Python) | `:snake:` |
-| 🐘 | Elephant (Apache Hadoop) | `:elephant:` |
-| 🍎 | Red Apple (Swift) | `:apple:` |
-| 💎 | Gem Stone (Ruby) | `:gem:` |
-| 🥐 | Croissant (Vue.js) | `:croissant:` |
-| 🍦 | Ice Cream (React) | `:icecream:` |
-| 🐋 | Whale (Apache Whale) | `:whale2:` |
-| 🐙 | Octopus (Octave) | `:octopus:` |
-| 🪐 | Saturn (Saturn.jl) | `:saturn:` |
-
-## Utilities
-
-| Emoji | Description | GitHub Code |
-|-------|------------|-------------|
-| 🍪 | Web Cookies     | `:cookie:` | 
-| 📦 | Package (Package Manager) | `:package:` |
-| ⚙️ | Gear (Configuration) | `:gear:` |
-| 🗜️ | Clamp (Compression) | `:compression:` |
-| 🏗 | Deployment / Infra | `:building_construction:` |
-| 🐳 | Whale (Docker) | `:whale:` |
-| ☸️ | Kubernetes          | `:wheel_of_dharma:` |
-| 🎡 | Helm Charts       | `:ferris_wheel:` |
-| 🧮 | Lambda Function   | `:abacus:` |
-| 🍱 | Namespaces        | `:bento:` |
-| ☁️  | Cloud Provider  | `:cloud:` |
-| 🐬 | Dolphin (DolphinDB) | `:dolphin:` |
-| 🐘 | Postgres            | `:elephant:` |
-| 🥬 | Mongodb             | `:leafy_green:` |
-| 🌱 | Migration script    | `:seedling:` |
+|  🎭  | Other | Be creative | 
 
 ## gitmoji
 
