@@ -50,6 +50,7 @@ I'm passionate about automation and emojis have been used in Git for a while... 
 | 🧠 | ChatGPT | `:brain:` |
 | 🏃 | Run Process | `:runner:` | 
 | 🐸 | Artifactory | `:frog:` |
+| 🎛 | Settings    | `:control_knobs:` |
 
 ## Gitmoji-cz
 
