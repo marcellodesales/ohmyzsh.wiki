@@ -53,6 +53,8 @@ To search for emojis based on a given keyword, just use https://emojidb.org/done
 | 🏃 | Run Process | `:runner:` | 
 | 🐸 | Artifactory | `:frog:` |
 | 🎛 | Settings    | `:control_knobs:` |
+| 🛣 | Paved Road | `:motorway:` |
+| 
 
 ## Gitmoji-cz
 
