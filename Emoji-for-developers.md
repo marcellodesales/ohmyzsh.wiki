@@ -199,6 +199,7 @@ Sure, here's a table with Gitmoji emojis and their corresponding GitHub codes:
 | 💁‍♀️ | Add or update contributor guidelines | `:woman-raising-hand:` |
 | 💬 | Work with text | `:speech_balloon:` |
 | 🙈 | Add or update a .gitignore file | `:see_no_evil:` |
+| 🧵 | Multi-threaded Env | `:thread:` |
 
 # Emoji for Developers
 
