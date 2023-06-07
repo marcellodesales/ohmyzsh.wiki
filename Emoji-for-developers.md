@@ -54,7 +54,7 @@ To search for emojis based on a given keyword, just use https://emojidb.org/done
 | 🐸 | Artifactory | `:frog:` |
 | 🎛 | Settings    | `:control_knobs:` |
 | 🛣 | Paved Road | `:motorway:` |
-| 
+
 
 ## Gitmoji-cz
 
@@ -158,7 +158,9 @@ See also [gitmoji](https://gitmoji.carloscuesta.me/).
 
 ## gitmoji
 
-Sure, here's a table with Gitmoji emojis and their corresponding GitHub codes:
+Sure, here's a table with Gitmoji emojis and their corresponding GitHub codes
+
+* https://github.com/carloscuesta/gitmoji/blob/master/packages/gitmojis/src/gitmojis.json
 
 | Emoji | Description | GitHub Code |
 |-------|-------------|-------------|
