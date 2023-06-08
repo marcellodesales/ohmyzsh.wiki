@@ -57,6 +57,7 @@ To search for emojis based on a given keyword, just use https://emojidb.org/done
 | 🚩 | Feature Flags | `:triangular_flag_on_post:` |
 | 🧬 | Data Liniage | `:dna:` |
 | 💸 | Cost Optimization | `:money_with_wings:` |
+| 🏘 | Multi-tenant | `:houses:` |
 
 ## Programming Strategies
 
