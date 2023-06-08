@@ -54,6 +54,20 @@ To search for emojis based on a given keyword, just use https://emojidb.org/done
 | 🐸 | Artifactory | `:frog:` |
 | 🎛 | Settings    | `:control_knobs:` |
 | 🛣 | Paved Road | `:motorway:` |
+| 🚩 | Feature Flags | `:triangular_flag_on_post:` |
+| 🧬 | Data Liniage | `:dna:` |
+| 💸 | Cost Optimization | `:money_with_wings:` |
+
+## Programming Strategies
+
+| Emoji | Description | GitHub Code |
+|-------|------------|-------------|
+| ⏲️ | Timeout | `:timer_clock:` |
+| 🏭 | Factory | `:factory:` |
+| 📆 | Scheduler | `:calendar:` |
+| 📢 | Notifications | `:loudspeaker:` |
+| ⏯️ | Blocking / Wait | `:play_or_pause_button:` |
+| 🔀 | Parallelism | `:twisted_rightwards_arrows:` |
 
 
 ## Gitmoji-cz
