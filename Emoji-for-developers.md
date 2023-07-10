@@ -58,6 +58,7 @@ To search for emojis based on a given keyword, just use https://emojidb.org/done
 | 🧬 | Data Liniage | `:dna:` |
 | 💸 | Cost Optimization | `:money_with_wings:` |
 | 🏘 | Multi-tenant | `:houses:` |
+| 🧶 | Node Yarn | `:yarn:` |
 
 ## Programming Strategies
 
