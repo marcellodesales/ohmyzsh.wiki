@@ -10,7 +10,7 @@ To search for emojis based on a given keyword, just use https://emojidb.org/done
 
 | Emoji | Description | GitHub Code |
 |-------|------------|-------------|
-| ☕ | Hot Beverage (Java) | `:coffee:` |
+| ☕ | Coffee (Java) | `:coffee:` |
 | 🦀 | Crab (Rust) | `:crab:` |
 | 🐍 | Snake (Python) | `:snake:` |
 | 🐘 | Elephant (Apache Hadoop) | `:elephant:` |
@@ -48,7 +48,8 @@ To search for emojis based on a given keyword, just use https://emojidb.org/done
 | 🩹 | Bug Patch | `:adhesive_bandage:` |
 | 🤖 | AI   | `:robot:` |
 | 💬 | Chat   | `:speech_ballon:` |
-| ⛓️ | Blockchain | `:chain:` |
+| 🦾 | AI Prompt | `:mechanical_arm:` |
+| ⛓️ | Blockchain / Distributed Ledger | `:chain:` |
 | 🧠 | ChatGPT | `:brain:` |
 | 🏃 | Run Process | `:runner:` | 
 | 🐸 | Artifactory | `:frog:` |
