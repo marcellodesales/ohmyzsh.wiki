@@ -11,6 +11,7 @@ To search for emojis based on a given keyword, just use https://emojidb.org/done
 | Emoji | Description | GitHub Code |
 |-------|------------|-------------|
 | ☕ | Coffee (Java) | `:coffee:` |
+| 🐹 | Golang       | `:hamster:` |
 | 🦀 | Crab (Rust) | `:crab:` |
 | 🐍 | Snake (Python) | `:snake:` |
 | 🐘 | Elephant (Apache Hadoop) | `:elephant:` |
@@ -60,6 +61,8 @@ To search for emojis based on a given keyword, just use https://emojidb.org/done
 | 💸 | Cost Optimization | `:money_with_wings:` |
 | 🏘 | Multi-tenant | `:houses:` |
 | 🧶 | Node Yarn | `:yarn:` |
+| ✂️  | Cut       | `:scissors:` |
+| 🧹 | Clean-up  | `:broom:` |
 
 ## Programming Strategies
 
