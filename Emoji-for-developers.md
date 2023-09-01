@@ -63,6 +63,8 @@ To search for emojis based on a given keyword, just use https://emojidb.org/done
 | 🧶 | Node Yarn | `:yarn:` |
 | ✂️  | Cut       | `:scissors:` |
 | 🧹 | Clean-up  | `:broom:` |
+| 🧩 | Component | `:jigsaw:` |
+| 🎰 | Random    | `:slot_machine:` |
 
 ## Programming Strategies
 
