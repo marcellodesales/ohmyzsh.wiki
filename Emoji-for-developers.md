@@ -10,18 +10,30 @@ To search for emojis based on a given keyword, just use https://emojidb.org/done
 
 | Emoji | Description | GitHub Code |
 |-------|------------|-------------|
-| ☕ | Coffee (Java) | `:coffee:` |
-| 🐹 | Golang       | `:hamster:` |
-| 🦀 | Crab (Rust) | `:crab:` |
-| 🐍 | Snake (Python) | `:snake:` |
-| 🐘 | Elephant (Apache Hadoop) | `:elephant:` |
-| 🍎 | Red Apple (Swift) | `:apple:` |
+| 🪶 | Apache        | `:feather:`
+| ☕  | Coffee (Java) | `:coffee:` |
+| 🐹 | Golang        | `:hamster:` |
+| 🦀 | Crab (Rust)      | `:crab:` |
+| 🐍 | Snake (Python)   | `:snake:` |
+| 🐘 | Elephant (PHP)   | `:elephant:` |
+| 🍎 | Apple (Swift)    | `:apple:` |
 | 💎 | Gem Stone (Ruby) | `:gem:` |
 | 🥐 | Croissant (Vue.js) | `:croissant:` |
-| 🍦 | Ice Cream (React) | `:icecream:` |
-| 🐋 | Whale (Apache Whale) | `:whale2:` |
-| 🐙 | Octopus (Octave) | `:octopus:` |
+| 🍦 | Ice Cream (React)  | `:icecream:` |
+| 🐙 | Octopus (Octave)   | `:octopus:` |
 | 🪐 | Saturn (Saturn.jl) | `:saturn:` |
+| 📜 | Javascript         | `:scroll:` |
+| 💻 | Machine C++      | `:computer:` |
+| 🎯 | Google Dart    | `:dart:` |
+
+## Frameworks
+
+| Emoji | Description | GitHub Code |
+|-------|------------|-------------|
+| 🍃    | SpringBoot | `:leaves:`|
+| 📶    | gRPC       | `:signal_strength:` 
+| 🅰️    | Angular        | `:a:`  |
+
 
 ## Utilities I'm maintaining
 
