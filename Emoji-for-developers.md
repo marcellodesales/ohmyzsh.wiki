@@ -66,6 +66,7 @@ I'm passionate about automation and emojis have been used in Git for a while... 
 | 🦾 | AI Prompt | `:mechanical_arm:` |
 | ⛓️ | Blockchain / Distributed Ledger | `:chain:` |
 | 🧠 | ChatGPT | `:brain:` |
+| 🦙 | Llama Model | `:llama:` |
 | 🏃 | Run Process | `:runner:` | 
 | 🐸 | Artifactory | `:frog:` |
 | 🎛 | Settings    | `:control_knobs:` |
