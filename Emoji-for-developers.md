@@ -37,7 +37,10 @@ I'm passionate about automation and emojis have been used in Git for a while... 
 | 🅰️    | Angular        | `:a:`  |
 
 
-## Utilities I'm maintaining
+## Utilities 
+
+* I'm maintaining some
+* Others I found online
 
 | Emoji | Description | GitHub Code |
 |-------|------------|-------------|
@@ -80,6 +83,12 @@ I'm passionate about automation and emojis have been used in Git for a while... 
 | 🧹 | Clean-up  | `:broom:` |
 | 🧩 | Component | `:jigsaw:` |
 | 🎰 | Random    | `:slot_machine:` |
+| 💅 | CSS | `` |
+| 🧪 | Experiment | `` |
+| 🎭 | Mock | `` |
+| 📕 | Storybook | `` |
+| 🌬️ | Smoke Tests | `` |
+| 🩹 | Patches | `` |
 
 ## Programming Strategies
 
