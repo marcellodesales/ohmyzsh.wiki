@@ -35,6 +35,7 @@ I'm passionate about automation and emojis have been used in Git for a while... 
 | 🍃    | SpringBoot | `:leaves:`|
 | 📶    | gRPC       | `:signal_strength:` 
 | 🅰️    | Angular        | `:a:`  |
+| :atom: | Atom      | `:atom:` |
 
 
 ## Utilities 
