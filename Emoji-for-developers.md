@@ -52,6 +52,7 @@ I'm passionate about automation and emojis have been used in Git for a while... 
 | 🏗 | Deployment / Infra | `:building_construction:` |
 | 🐳 | Whale (Docker) | `:whale:` |
 | ☸️ | Kubernetes          | `:wheel_of_dharma:` |
+| 🦑  | ArgoCD          | `:squid:` |
 | 🎡 | Helm Charts       | `:ferris_wheel:` |
 | 🧮 | Lambda Function   | `:abacus:` |
 | 🍱 | Namespaces        | `:bento:` |
